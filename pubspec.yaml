@@ -1,0 +1,40 @@
+name: apis
+description: "Projet Météo Elite - ITAC / Lycée Philippe Guerrier"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0        # Pou APIs REST (Séance APIs)
+  intl: ^0.19.0       # Pou fòma dat
+  
+  # Baz de done (Séance SQLite)
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  sqflite_common_ffi: ^2.3.0+2 # Obligatwa pou Windows Desktop
+
+  # Medya (Séance image_picker)
+  image_picker: ^1.0.4
+
+  # Localisation (GPS otomatik)
+  geolocator: ^10.1.0
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asire w ou dekomante seksyon sa a si w gen imaj lokal
+  # assets:
+  #   - assets/images/
